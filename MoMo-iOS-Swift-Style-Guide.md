@@ -527,7 +527,3 @@ import URLNavigator
       // ...
     }
     ```
-
-## 라이센스
-
-본 문서는 [크리에이티브 커먼즈 저작자표시 4.0 국제 라이센스](http://creativecommons.org/licenses/by/4.0/)에 따라 이용할 수 있으며, 저작권은 [전수열](https://github.com/devxoul)과 [StyleShare](https://stylesha.re)에게 있습니다.
